@@ -7,7 +7,7 @@ sentences = text.split(". ")
 print(sentences[0])
 
 print("4)")
-sentences2 = sentences.reverse()
+sentences2 = sentences[::-1]
 print("ДО")
 print(sentences)
 print("ПОСЛЕ")
@@ -36,3 +36,9 @@ for i in range(len(words)):
     if c > 1:
         print(a + ": " + str(c))
         arr.append(a)
+
+
+print("6)")
+atext = text.replace("а", "о")
+aAtext = text.replace("А", "О")
+print(aAtext)
