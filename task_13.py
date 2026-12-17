@@ -94,5 +94,3 @@ plt.legend()
 plt.grid(True)
 
 plt.show()
-aAtext = text.replace("А", "О")
-print(aAtext)
