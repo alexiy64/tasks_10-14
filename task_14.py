@@ -21,7 +21,7 @@ x = sp.symbols('x')
 f = x**2 * sp.sin(3*x) * sp.exp(-x)
 
 df = sp.diff(f, x)
-print('\nПроизводная:', df)
+print('\nПроизводная:', df.simplify())
 print('Значение в точке pi/4:', df.subs(x, sp.pi/4).simplify())
 
 
